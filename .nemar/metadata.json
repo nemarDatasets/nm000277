@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study G)",
-  "description": "Study G of the bigP3BCI collection, comprising EEG recordings from 20 healthy participants using a 9x8 character grid P300 speller with checkerboard/dynamic stimulus presentation. Data were recorded with 16 channels at 256 Hz and annotated with HED tags for target and non-target events. The dataset is a MOABB-derived version of the PhysioNet bigP3BCI resource, intended for machine learning and benchmarking of P300-based brain-computer interfaces.",
-  "methods_description": "EEG was recorded from 16 channels (standard 10-20 montage) using a g.USBamp (g.tec) amplifier at 256 Hz in a laboratory setting. Participants used a P300 speller with a 9x8 character grid and online feedback, with calibration followed by test sessions. One session per subject.",
+  "description": "Study G of the bigP3BCI collection, a large open P300-based brain-computer interface dataset. It contains 16-channel EEG recorded from 20 healthy participants using a 9x8 checkerboard/dynamic speller paradigm with target and non-target flashes. Data were recorded at 256 Hz and are organized in BIDS with HED event annotations for machine learning and BCI benchmarking.",
+  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier at 256 Hz from 16 channels placed according to the standard 10-20 montage. Participants completed a P300 speller task with a calibration phase followed by online testing with feedback, in a laboratory environment.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -76,18 +76,20 @@
     "eeg"
   ],
   "sizes": [
-    "1.61 GB (641 files)"
+    "2.03 GB (1281 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".jsonl",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "4740e9e8145cf67a868f65b59cc823482a7711d2a96881484d8f659b563b0421"
+  "source_hash": "33da8db4376671334c92b1968fb44cb62cc5f6a30e3dae154870e5705b945c89"
 }
